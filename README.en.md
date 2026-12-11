@@ -1,5 +1,19 @@
 # dsh-companion
 
+> **⚠️ End of maintenance (2026-12-11)**
+>
+> This repository is no longer maintained: no new features, fixes, or releases. The code and
+> past issues remain available for reference only.
+>
+> To keep using the client, switch to **[dsh-Chat](https://gitee.com/westanke/dsh-Chat)** — one
+> Flutter codebase for Android / iOS / HarmonyOS, speaking the same bridge protocol.
+>
+> - Downloads (primary): <https://gitee.com/westanke/dsh-Chat/releases>
+> - GitHub: <https://github.com/westanke/dsh-Chat/releases> ·
+>   AtomGit: <https://atomgit.com/westanke163/dsh-Chat/releases>
+>
+> <img src="assets/notice/dsh-chat-download-qr.png" alt="Scan to download dsh-Chat" width="200">
+
 <p align="center">
   <strong>Your own DeepSeek Harness, on Android.</strong>
 </p>
